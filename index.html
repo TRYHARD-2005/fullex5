@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>BMI Calculator</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg,#6a11cb,#2575fc);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card{
+    background: white;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    width: 320px;
+    text-align: center;
+}
+
+h2{
+    margin-bottom: 20px;
+    color: #333;
+}
+
+label{
+    font-weight: bold;
+    display: block;
+    margin-top: 10px;
+    text-align: left;
+}
+
+input{
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+}
+
+input:focus{
+    border-color: #2575fc;
+    outline: none;
+}
+
+button{
+    width: 100%;
+    margin-top: 20px;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background: #2575fc;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover{
+    background: #1b5edc;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="card">
+
+<h2>BMI Calculator</h2>
+
+<form action="/calculate" method="post">
+
+<label>Height (meters)</label>
+<input type="text" name="height" placeholder="Enter height">
+
+<label>Weight (kg)</label>
+<input type="text" name="weight" placeholder="Enter weight">
+
+<button type="submit">Calculate BMI</button>
+
+</form>
+
+</div>
+
+</body>
+</html>
